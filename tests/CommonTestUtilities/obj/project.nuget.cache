@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "JQdmDqyoABc=",
+  "success": true,
+  "projectFilePath": "C:\\Workspace\\CashFlow\\tests\\CommonTestUtilities\\CommonTestUtilities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tripl\\.nuget\\packages\\bogus\\35.6.3\\bogus.35.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}
